@@ -1,0 +1,14 @@
+.card-usuario {
+    border: 1px solid #ccc;
+    padding: 10px;
+    text-align: center;
+    border-radius: 8px;
+    width: 200px;
+  }
+  
+  .card-usuario img {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+  }
+  
